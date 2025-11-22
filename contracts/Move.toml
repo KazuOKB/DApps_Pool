@@ -1,0 +1,13 @@
+[package]
+name = "charity_bet"
+version = "0.0.1"
+edition = "2024.beta"
+
+[addresses]
+charity_bet = "0x0"
+dapps_workshop = "0x0"
+
+[dependencies.Sui]
+git = "https://github.com/MystenLabs/sui.git"
+subdir = "crates/sui-framework/packages/sui-framework"
+rev = "framework/testnet"
